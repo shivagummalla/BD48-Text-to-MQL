@@ -1,0 +1,33 @@
+# python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# local services and secrets
+.env
+logs/
+*.log
+
+# dataset resources outside the repository
+spider_data/
+docspider/
+
+# generated results and temporary artifacts
+comparison_results_*.txt
+ground-truth-*.tsv
+expected_results/
+achieved_results/
+
+# editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# streamlit and test artifacts
+.streamlit/
+.pytest_cache/
+.coverage

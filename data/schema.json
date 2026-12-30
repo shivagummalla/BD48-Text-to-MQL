@@ -1,0 +1,203 @@
+{
+    "database": "bd48",
+    "collections": {
+        "students": {
+            "collection": "students",
+            "sampled_documents": 5,
+            "estimated_total_documents": 5,
+            "fields": {
+                "_id": {
+                    "types": {
+                        "objectId": 5
+                    },
+                    "samples": [
+                        "6b351f50142e3d904d924ea7",
+                        "6b351f50142e3d904d924ea8",
+                        "6b351f50142e3d904d924ea9",
+                        "6b351f50142e3d904d924eaa",
+                        "6b351f50142e3d904d924eab"
+                    ],
+                    "present_in_sample": 5,
+                    "missing_in_sample": 0,
+                    "sampled_documents": 5
+                },
+                "active": {
+                    "types": {
+                        "boolean": 5
+                    },
+                    "samples": [
+                        true,
+                        false
+                    ],
+                    "present_in_sample": 5,
+                    "missing_in_sample": 0,
+                    "sampled_documents": 5
+                },
+                "age": {
+                    "types": {
+                        "integer": 5
+                    },
+                    "samples": [
+                        22,
+                        21,
+                        19,
+                        23,
+                        20
+                    ],
+                    "present_in_sample": 5,
+                    "missing_in_sample": 0,
+                    "sampled_documents": 5
+                },
+                "department": {
+                    "types": {
+                        "string": 5
+                    },
+                    "samples": [
+                        "CSE",
+                        "AIE",
+                        "ECE",
+                        "IT"
+                    ],
+                    "present_in_sample": 5,
+                    "missing_in_sample": 0,
+                    "sampled_documents": 5
+                },
+                "marks": {
+                    "types": {
+                        "object": 5
+                    },
+                    "samples": [
+                        {
+                            "python": 85,
+                            "java": 90
+                        },
+                        {
+                            "python": 92,
+                            "java": 88
+                        },
+                        {
+                            "python": 75,
+                            "java": 70
+                        },
+                        {
+                            "python": 95,
+                            "java": 94
+                        },
+                        {
+                            "python": 80,
+                            "java": 82
+                        }
+                    ],
+                    "present_in_sample": 5,
+                    "missing_in_sample": 0,
+                    "sampled_documents": 5
+                },
+                "marks.java": {
+                    "types": {
+                        "integer": 5
+                    },
+                    "samples": [
+                        90,
+                        88,
+                        70,
+                        94,
+                        82
+                    ],
+                    "present_in_sample": 5,
+                    "missing_in_sample": 0,
+                    "sampled_documents": 5
+                },
+                "marks.python": {
+                    "types": {
+                        "integer": 5
+                    },
+                    "samples": [
+                        85,
+                        92,
+                        75,
+                        95,
+                        80
+                    ],
+                    "present_in_sample": 5,
+                    "missing_in_sample": 0,
+                    "sampled_documents": 5
+                },
+                "name": {
+                    "types": {
+                        "string": 5
+                    },
+                    "samples": [
+                        "Rahul",
+                        "Priya",
+                        "Arun",
+                        "Sneha",
+                        "Kiran"
+                    ],
+                    "present_in_sample": 5,
+                    "missing_in_sample": 0,
+                    "sampled_documents": 5
+                },
+                "skills": {
+                    "types": {
+                        "array": 5
+                    },
+                    "samples": [
+                        [
+                            "Python",
+                            "MongoDB"
+                        ],
+                        [
+                            "AI",
+                            "Python"
+                        ],
+                        [
+                            "C",
+                            "Embedded Systems"
+                        ],
+                        [
+                            "Python",
+                            "AI",
+                            "SQL"
+                        ],
+                        [
+                            "Java",
+                            "SQL"
+                        ]
+                    ],
+                    "present_in_sample": 5,
+                    "missing_in_sample": 0,
+                    "sampled_documents": 5
+                },
+                "skills[]": {
+                    "types": {
+                        "string": 5
+                    },
+                    "samples": [
+                        "Python",
+                        "AI",
+                        "C",
+                        "Java"
+                    ],
+                    "present_in_sample": 5,
+                    "missing_in_sample": 0,
+                    "sampled_documents": 5
+                },
+                "student_id": {
+                    "types": {
+                        "integer": 5
+                    },
+                    "samples": [
+                        101,
+                        102,
+                        103,
+                        104,
+                        105
+                    ],
+                    "present_in_sample": 5,
+                    "missing_in_sample": 0,
+                    "sampled_documents": 5
+                }
+            }
+        }
+    }
+}

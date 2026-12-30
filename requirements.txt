@@ -1,0 +1,9 @@
+pymongo
+python-dotenv
+ollama
+streamlit
+requests
+fastapi
+uvicorn
+pandas
+pydantic

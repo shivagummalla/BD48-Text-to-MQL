@@ -10,7 +10,7 @@ from backend.validator.mql_validator import MQLValidator
 class RepairPipeline:
     def __init__(self):
         self.retriever = SchemaRetriever()
-        self.generator = MQLGenerator()
+        self.generator = MQLGenerator(self.retriever)
         self.validator = MQLValidator()
         self.executor = MQLExecutor()
         self.repairer = MQLRepair()
@@ -109,6 +109,7 @@ class RepairPipeline:
 
     def close(self):
         self.executor.close()
+        self.retriever.close()
 
 
 if __name__ == "__main__":

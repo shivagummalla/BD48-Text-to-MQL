@@ -1,4 +1,3 @@
-
 import json
 
 from backend.generator.ollama_client import llm
@@ -6,8 +5,13 @@ from backend.retrieval.schema_retriever import SchemaRetriever
 
 
 class MQLGenerator:
-    def __init__(self):
-        self.retriever = SchemaRetriever()
+    def __init__(self, retriever=None):
+        self.retriever = retriever or SchemaRetriever()
+        self._owns_retriever = retriever is None
+
+    def close(self):
+        if self._owns_retriever:
+            self.retriever.close()
 
     def build_prompt(self, question, database_id):
         retrieved_schema = self.retriever.retrieve(
